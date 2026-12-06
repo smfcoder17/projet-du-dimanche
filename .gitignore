@@ -1,0 +1,27 @@
+# Secrets : ce repo est public
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Paramètres locaux de Claude Code
+.claude/settings.local.json
+
+# Dépendances et builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
